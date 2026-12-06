@@ -1,0 +1,22 @@
+.featured-carousel-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.featured-carousel-section .section-heading {
+    margin-bottom: 10px;
+}
+
+.carousel-hint {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .featured-carousel-section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+}
